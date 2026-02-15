@@ -1,0 +1,306 @@
+/* Audit Log Tab Styles */
+.audit-log-tab {
+  width: 100%;
+}
+
+/* Statistics */
+.log-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-box {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-box:hover {
+  border-color: #2563eb;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.1);
+}
+
+.stat-number {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+.stat-name {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+/* Filter Section */
+.filter-section {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 6px;
+  margin-bottom: 24px;
+}
+
+.filter-section h3 {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  color: #1a202c;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.filter-grid .form-group {
+  margin-bottom: 0;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.empty-state .material-icons {
+  font-size: 48px;
+  color: #cbd5e1;
+  margin-bottom: 16px;
+}
+
+.empty-state p {
+  color: #999;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Timeline */
+.logs-timeline {
+  position: relative;
+  padding: 20px 0;
+}
+
+.logs-timeline::before {
+  content: '';
+  position: absolute;
+  left: 20px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #e2e8f0, transparent);
+}
+
+.log-entry {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.log-marker {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.action-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: white;
+  font-size: 20px;
+}
+
+.action-create {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.action-update {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.action-delete {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+}
+
+.action-view {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.action-other {
+  background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+}
+
+.log-content {
+  flex: 1;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.log-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.log-header strong {
+  color: #1a202c;
+  font-size: 13px;
+}
+
+.log-module {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.log-time {
+  margin-left: auto;
+  font-size: 11px;
+  color: #999;
+}
+
+.log-details {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.log-user {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.log-user .material-icons {
+  font-size: 14px;
+}
+
+.log-description {
+  flex: 1;
+}
+
+.log-changes {
+  background: #f8f9fa;
+  padding: 8px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+.changes-label {
+  font-weight: 600;
+  color: #1a202c;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.changes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.change-item {
+  color: #666;
+  padding-left: 8px;
+  border-left: 2px solid #2563eb;
+}
+
+/* Legend Cards */
+.legend-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.legend-card {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  align-items: flex-start;
+}
+
+.legend-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: white;
+  flex-shrink: 0;
+  font-size: 18px;
+}
+
+.legend-card strong {
+  display: block;
+  color: #1a202c;
+  margin-bottom: 2px;
+}
+
+.legend-card p {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .logs-timeline::before {
+    left: 8px;
+  }
+
+  .log-entry {
+    gap: 12px;
+  }
+
+  .action-badge {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+
+  .log-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .log-time {
+    margin-left: 0;
+  }
+
+  .filter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .log-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

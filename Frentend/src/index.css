@@ -1,0 +1,61 @@
+@import "material-icons/iconfont/material-icons.css";
+@import url("https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+}
+
+:root {
+  /* --header-height:60px; */
+  --header-height: 4rem;
+  --nav-width: 10rem;
+  --primary-color: #2563eb; /* Blue Accent */
+  --bg-color: #ffffff;
+  --header-bg-color: #111827;
+  --menu-hover-color: #2563eb;
+  --text-color: #1e293b;
+  --border-color: #e2e8f0;
+  --page-title-color: #FFA718;
+  --font-family: "Segoe UI", Roboto, sans-serif;
+  
+  /* Spacing System - Base Unit */
+  --base-spacing: 1rem;
+  
+  /* Spacing Sizes (multiples of base spacing) */
+  --spacing-xs: calc(var(--base-spacing) * 0.25);   /* 0.25rem = 4px */
+  --spacing-sm: calc(var(--base-spacing) * 0.5);    /* 0.5rem = 8px */
+  --spacing-md: var(--base-spacing);                 /* 1rem = 16px */
+  --spacing-lg: calc(var(--base-spacing) * 1.5);    /* 1.5rem = 24px */
+  --spacing-xl: calc(var(--base-spacing) * 2);      /* 2rem = 32px */
+  --spacing-2xl: calc(var(--base-spacing) * 3);     /* 3rem = 48px */
+  --spacing-3xl: calc(var(--base-spacing) * 4);     /* 4rem = 64px */
+  
+  /* Border Radius */
+  --radius: 0.5rem;
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-lg: calc(var(--radius) * 1.5);
+}
+
+.page-title {
+  position: fixed;
+  top: 2.2rem;
+  left: -1px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  width: 100vw;
+}
+
+.page-title h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--page-title-color);
+}
